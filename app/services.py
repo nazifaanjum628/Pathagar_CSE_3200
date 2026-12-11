@@ -14,7 +14,6 @@ USERNAME_RE = re.compile(r"^[A-Za-z0-9_]{3,30}$")
 PASSWORD_MIN, PASSWORD_MAX = 6, 72
 
 
-# ---- time helpers ----------------------------------------------------------
 
 def utcnow():
     return datetime.now(timezone.utc)
@@ -27,8 +26,6 @@ def iso(dt):
 def parse_iso(text):
     return datetime.fromisoformat(text)
 
-
-# ---- validation ------------------------------------------------------------
 
 def _clean_isbn(value):
     cleaned = re.sub(r"[\s-]", "", str(value or ""))
