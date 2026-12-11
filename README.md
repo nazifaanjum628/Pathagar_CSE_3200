@@ -98,3 +98,12 @@ Copy the `data/` folder (both databases, uploaded covers in `data/uploads/`, sec
 
 ## Known limitations
 Throttling is per-process memory; no password reset or HTTPS; SQLite has a single writer; search has prefix/stemming but no typo tolerance; digital file hosting, fines and notifications are out of scope (SRS §3.4).
+## Team Contributions
+
+### Afshara Tasnim – Circulation and Search Management
+
+- Responsible for book borrowing, returning, and renewal management.
+- Responsible for enforcing loan restrictions and borrowing rules.
+- Responsible for full-text search using SQLite FTS5.
+- Responsible for search index synchronization and background overdue checking.
+- Responsible for testing and maintaining circulation and search functionalities.
